@@ -8,23 +8,23 @@ class DscDatabricks < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.0/dsc_databricks_0.10.0_darwin_arm64.tar.gz"
-      sha256 "c225091abf81c0c64ce21891546942362ad863fcf8bd082c047a767e55a36b3f"
+      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.1/dsc_databricks_0.10.1_darwin_arm64.tar.gz"
+      sha256 "dc3e05bc1eb9ecb2db970dfa212f30b0db79593397c3b612b2be1ce822db0cf8"
     end
     on_intel do
-      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.0/dsc_databricks_0.10.0_darwin_amd64.tar.gz"
-      sha256 "2a3b5d6ae9df44d36db984a18434d37cf235851bec7e819400ad36989a117b45"
+      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.1/dsc_databricks_0.10.1_darwin_amd64.tar.gz"
+      sha256 "95583fbf141a2302425e4751bb194c74ec501899663d33c272d4b49b40670070"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.0/dsc_databricks_0.10.0_linux_arm64.tar.gz"
-      sha256 "72600ee2143279eec9d75b64a7da665108ef26c56ea68594fa1ccc6753405372"
+      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.1/dsc_databricks_0.10.1_linux_arm64.tar.gz"
+      sha256 "784c120702d61caa8393587d96f89bb786dc964f1ef3bbdbd25e7123b076c03d"
     end
     on_intel do
-      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.0/dsc_databricks_0.10.0_linux_amd64.tar.gz"
-      sha256 "bb9be337d812d6eabba1446d6ab07d19ce663b29fc98569eca41cca4b33ffa9d"
+      url "https://github.com/LibreDsc/dsc-databricks/releases/download/v0.10.1/dsc_databricks_0.10.1_linux_amd64.tar.gz"
+      sha256 "21823777898d4da4b27e65596f6a090870c32a33cef37d7f0d4c6150e1a2599c"
     end
   end
 
